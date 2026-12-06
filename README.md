@@ -69,3 +69,13 @@ See **[REPORT.md](REPORT.md)** for full methodology, diagnostic analysis, and co
    python scripts/04_backtest.py
    python scripts/05_generate_plots.py
    ```
+
+4. **Interactive Prediction & Custom Date Checker:**
+   ```bash
+   python scripts/predict.py
+   ```
+   Or via CLI flags (test a past unseen date against actual prices, or forecast future trading days):
+   ```bash
+   python scripts/predict.py --ticker AAPL --mode check --date 2026-10-01 --days 5
+   python scripts/predict.py --ticker AAPL --mode future --days 5
+   ```

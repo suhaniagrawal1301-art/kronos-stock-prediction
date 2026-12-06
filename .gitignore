@@ -15,3 +15,5 @@ __pycache__/
 venv/
 .DS_Store
 *.log
+results/custom_check_*.png
+results/live_forecast_*.png
