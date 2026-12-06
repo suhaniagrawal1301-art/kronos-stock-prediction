@@ -32,7 +32,8 @@ See **[REPORT.md](REPORT.md)** for full methodology, diagnostic analysis, and co
 │   ├── 02_download_data.py     # Download & preprocess yfinance OHLCV data
 │   ├── 03_finetune.py          # Two-stage fine-tuning (CUDA / Apple MPS / CPU)
 │   ├── 04_backtest.py          # Strictly causal walk-forward backtest & metrics
-│   └── 05_generate_plots.py    # Generate training & backtest evaluation plots
+│   ├── 05_generate_plots.py    # Generate training & backtest evaluation plots
+│   └── predict.py              # Interactive ticker/date accuracy check & forecast
 ├── results/
 │   ├── figures/                # PNG plots for training, forecasts, and backtest
 │   ├── training_history.json   # Epoch-by-epoch train/val loss history
@@ -79,3 +80,30 @@ See **[REPORT.md](REPORT.md)** for full methodology, diagnostic analysis, and co
    python scripts/predict.py --ticker AAPL --mode check --date 2026-10-01 --days 5
    python scripts/predict.py --ticker AAPL --mode future --days 5
    ```
+
+---
+
+## Running the Web Dashboard (Optional)
+
+The cloned `Kronos/webui` directory includes an interactive Flask + Plotly dashboard for exploring candlestick forecasts in your browser (`http://localhost:7070`):
+
+1. **Install the Web UI dependencies:**
+   ```bash
+   pip install -r Kronos/webui/requirements.txt
+   ```
+
+2. **Copy your downloaded stock data into `Kronos/data/` so it appears in the dashboard dropdown:**
+   ```bash
+   mkdir -p Kronos/data
+   cp data/AAPL_1d.csv Kronos/data/
+   ```
+
+3. **Start the Web UI server:**
+   ```bash
+   cd Kronos/webui
+   python run.py
+   ```
+
+4. **Open [http://localhost:7070](http://localhost:7070)** in your browser.
+   - Select `AAPL_1d.csv` as the data file, choose a Kronos model (`kronos-small` / `kronos-mini` / `kronos-base`), and click **Load Model** → **Predict**.
+   - *Note for Apple Silicon Mac users:* Select **`cpu`** as the device in the Web UI (upstream `Kronos/webui/app.py` runs pre-trained Hugging Face weights without `.eval()`, so `mps` may trigger an attention dropout error). Use `scripts/predict.py` or `scripts/04_backtest.py` for MPS-accelerated inference with your **fine-tuned** checkpoint.
