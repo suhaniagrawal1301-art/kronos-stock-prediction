@@ -1,0 +1,46 @@
+data:
+  data_path: "data/AAPL_1d.csv"
+  lookback_window: 90
+  predict_window: 10
+  max_context: 512
+  clip: 5.0
+  train_ratio: 0.70
+  val_ratio: 0.15
+  test_ratio: 0.15
+
+training:
+  tokenizer_epochs: 15
+  basemodel_epochs: 20
+  batch_size: 32
+  log_interval: 30
+  num_workers: 0
+  seed: 42
+  tokenizer_learning_rate: 0.0001
+  predictor_learning_rate: 0.00003
+  adam_beta1: 0.9
+  adam_beta2: 0.95
+  adam_weight_decay: 0.1
+  accumulation_steps: 1
+
+model_paths:
+  pretrained_tokenizer: "pretrained/Kronos-Tokenizer-base"
+  pretrained_predictor: "pretrained/Kronos-small"
+  exp_name: "AAPL_1d_kronos_small"
+  base_path: "checkpoints"
+  base_save_path: ""
+  finetuned_tokenizer: ""
+  tokenizer_save_name: "tokenizer"
+  basemodel_save_name: "basemodel"
+
+experiment:
+  name: "aapl_1d_kronos_small_finetune"
+  description: "Fine-tune Kronos-Tokenizer-base and Kronos-small on AAPL daily OHLCV (2010-2021 train, 2021-2024 val, 2024-2026 test)"
+  use_comet: false
+  train_tokenizer: true
+  train_basemodel: true
+  skip_existing: false
+
+device:
+  use_cuda: false
+  use_mps: true
+  device_id: 0

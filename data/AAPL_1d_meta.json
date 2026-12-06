@@ -1,0 +1,26 @@
+{
+  "ticker": "AAPL",
+  "interval": "1d",
+  "auto_adjust": true,
+  "total_rows": 4257,
+  "start_date": "2010-01-04 00:00:00",
+  "end_date": "2026-12-04 00:00:00",
+  "splits": {
+    "train": {
+      "rows": 2979,
+      "start": "2010-01-04 00:00:00",
+      "end": "2021-11-01 00:00:00"
+    },
+    "val": {
+      "rows": 639,
+      "start": "2021-11-02 00:00:00",
+      "end": "2024-05-17 00:00:00"
+    },
+    "test": {
+      "rows": 639,
+      "start": "2024-05-20 00:00:00",
+      "end": "2026-12-04 00:00:00"
+    }
+  },
+  "csv_path": "/Users/suhanisinghal/Desktop/project2/data/AAPL_1d.csv"
+}

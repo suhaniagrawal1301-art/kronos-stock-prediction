@@ -1,0 +1,231 @@
+{
+  "test_period": {
+    "start_date": "2024-05-20",
+    "end_date": "2026-11-30",
+    "num_windows": 635
+  },
+  "forecast_metrics": {
+    "zeroshot_h1": {
+      "n_forecasts": 635,
+      "mae": 3.487136360228531,
+      "rmse": 4.833127721969024,
+      "mape_pct": 1.4064743281774463,
+      "r2": 0.9879548941943856,
+      "naive_mae": 2.9594720314806833,
+      "naive_rmse": 4.265548484448561,
+      "directional_accuracy_pct": 49.76377952755905,
+      "up_day_accuracy_pct": 52.72206303724928,
+      "down_day_accuracy_pct": 46.15384615384615,
+      "pearson_ic": -0.09250622265656282,
+      "pearson_ic_pval": 0.019727456401587795,
+      "spearman_rank_ic": -0.05722479961119674,
+      "spearman_rank_ic_pval": 0.1497659139922705
+    },
+    "finetuned_h1": {
+      "n_forecasts": 635,
+      "mae": 3.523130690206693,
+      "rmse": 4.870336837872094,
+      "mape_pct": 1.414928790696699,
+      "r2": 0.9877687153843207,
+      "naive_mae": 2.9594720314806833,
+      "naive_rmse": 4.265548484448561,
+      "directional_accuracy_pct": 47.874015748031496,
+      "up_day_accuracy_pct": 53.581661891117484,
+      "down_day_accuracy_pct": 40.909090909090914,
+      "pearson_ic": -0.04228002978479819,
+      "pearson_ic_pval": 0.28741943566462136,
+      "spearman_rank_ic": -0.057521276152010074,
+      "spearman_rank_ic_pval": 0.14766361652443177
+    },
+    "zeroshot_h5": {
+      "n_forecasts": 635,
+      "mae": 9.842458289439284,
+      "rmse": 12.787027339180463,
+      "mape_pct": 3.980205535304391,
+      "r2": 0.9169432391148888,
+      "naive_mae": 7.436093572181039,
+      "naive_rmse": 9.727318652777127,
+      "directional_accuracy_pct": 50.70866141732283,
+      "up_day_accuracy_pct": 50.27624309392266,
+      "down_day_accuracy_pct": 51.28205128205128,
+      "pearson_ic": 0.14210857287204404,
+      "pearson_ic_pval": 0.0003278803553793541,
+      "spearman_rank_ic": 0.06909646829233543,
+      "spearman_rank_ic_pval": 0.08188969234511487
+    },
+    "finetuned_h5": {
+      "n_forecasts": 635,
+      "mae": 10.83958401417169,
+      "rmse": 14.093331484107454,
+      "mape_pct": 4.349582454453451,
+      "r2": 0.8991065119473196,
+      "naive_mae": 7.436093572181039,
+      "naive_rmse": 9.727318652777127,
+      "directional_accuracy_pct": 49.60629921259843,
+      "up_day_accuracy_pct": 40.607734806629836,
+      "down_day_accuracy_pct": 61.53846153846154,
+      "pearson_ic": 0.11914901466137627,
+      "pearson_ic_pval": 0.0026361073817663576,
+      "spearman_rank_ic": 0.05970754459216197,
+      "spearman_rank_ic_pval": 0.13284952575953946
+    },
+    "zeroshot_10d": {
+      "n_points": 630,
+      "mae": 10.469169108072917,
+      "rmse": 14.805000672974202,
+      "mape_pct": 4.209563580336035
+    },
+    "finetuned_10d": {
+      "n_points": 630,
+      "mae": 12.204476613847037,
+      "rmse": 17.167024613853187,
+      "mape_pct": 4.822126233928016
+    }
+  },
+  "trading_backtest_10bps": {
+    "zeroshot": {
+      "buy_and_hold": {
+        "total_return_pct": 88.36361203552808,
+        "cagr_pct": 28.56793591668079,
+        "ann_volatility_pct": 27.919189713631496,
+        "sharpe_ratio": 1.0390173259576552,
+        "sortino_ratio": 1.045035329733355,
+        "max_drawdown_pct": -33.360518545148196,
+        "calmar_ratio": 0.8563396842293861,
+        "win_rate_pct": 54.96062992125984,
+        "profit_factor": 1.2145979796501656,
+        "market_exposure_pct": 100.0,
+        "num_position_changes": 1,
+        "tx_cost_bps": 0.0
+      },
+      "long_cash_h1": {
+        "total_return_pct": -1.27158199123506,
+        "cagr_pct": -0.5065762051718936,
+        "ann_volatility_pct": 21.390766477338417,
+        "sharpe_ratio": 0.08157634213558393,
+        "sortino_ratio": 0.0792069453229483,
+        "max_drawdown_pct": -29.03600107451413,
+        "calmar_ratio": -0.017446486651928543,
+        "win_rate_pct": 52.366863905325445,
+        "profit_factor": 1.0208688874494252,
+        "market_exposure_pct": 53.22834645669291,
+        "num_position_changes": 207,
+        "tx_cost_bps": 10.0
+      },
+      "long_cash_h1_thresh_10bps": {
+        "total_return_pct": -1.0965490961701074,
+        "cagr_pct": -0.43661349084788137,
+        "ann_volatility_pct": 21.0656081451542,
+        "sharpe_ratio": 0.08291275543920629,
+        "sortino_ratio": 0.07895596297351751,
+        "max_drawdown_pct": -29.44887025786874,
+        "calmar_ratio": -0.01482615417924965,
+        "win_rate_pct": 52.73311897106109,
+        "profit_factor": 1.0220637591421662,
+        "market_exposure_pct": 48.976377952755904,
+        "num_position_changes": 214,
+        "tx_cost_bps": 10.0
+      },
+      "long_short_h1": {
+        "total_return_pct": -52.334395325988446,
+        "cagr_pct": -25.476100769764976,
+        "ann_volatility_pct": 28.098484841501993,
+        "sharpe_ratio": -0.9067704530730973,
+        "sortino_ratio": -0.9372251866985295,
+        "max_drawdown_pct": -64.92151401317723,
+        "calmar_ratio": -0.3924138424220059,
+        "win_rate_pct": 46.2992125984252,
+        "profit_factor": 0.8442566132883568,
+        "market_exposure_pct": 100.0,
+        "num_position_changes": 207,
+        "tx_cost_bps": 10.0
+      },
+      "long_cash_h5_signal": {
+        "total_return_pct": 27.943491174829415,
+        "cagr_pct": 10.27325996499524,
+        "ann_volatility_pct": 21.08020685291836,
+        "sharpe_ratio": 0.5677553465005424,
+        "sortino_ratio": 0.47966556974941293,
+        "max_drawdown_pct": -24.289292086853152,
+        "calmar_ratio": 0.4229542766524577,
+        "win_rate_pct": 54.920634920634924,
+        "profit_factor": 1.1626836382055215,
+        "market_exposure_pct": 49.60629921259843,
+        "num_position_changes": 102,
+        "tx_cost_bps": 10.0
+      }
+    },
+    "finetuned": {
+      "buy_and_hold": {
+        "total_return_pct": 88.36361203552808,
+        "cagr_pct": 28.56793591668079,
+        "ann_volatility_pct": 27.919189713631496,
+        "sharpe_ratio": 1.0390173259576552,
+        "sortino_ratio": 1.045035329733355,
+        "max_drawdown_pct": -33.360518545148196,
+        "calmar_ratio": 0.8563396842293861,
+        "win_rate_pct": 54.96062992125984,
+        "profit_factor": 1.2145979796501656,
+        "market_exposure_pct": 100.0,
+        "num_position_changes": 1,
+        "tx_cost_bps": 0.0
+      },
+      "long_cash_h1": {
+        "total_return_pct": -10.824805886943246,
+        "cagr_pct": -4.444797549745816,
+        "ann_volatility_pct": 23.6743484077188,
+        "sharpe_ratio": -0.07468426187773211,
+        "sortino_ratio": -0.07342931274612817,
+        "max_drawdown_pct": -27.542642080735202,
+        "calmar_ratio": -0.1613787644887832,
+        "win_rate_pct": 51.40449438202247,
+        "profit_factor": 0.981515996340336,
+        "market_exposure_pct": 56.06299212598426,
+        "num_position_changes": 241,
+        "tx_cost_bps": 10.0
+      },
+      "long_cash_h1_thresh_10bps": {
+        "total_return_pct": -17.798602014185605,
+        "cagr_pct": -7.483375623586341,
+        "ann_volatility_pct": 23.409762231438524,
+        "sharpe_ratio": -0.21618464929893888,
+        "sortino_ratio": -0.2070635825916197,
+        "max_drawdown_pct": -31.217417190368003,
+        "calmar_ratio": -0.23971796186570182,
+        "win_rate_pct": 51.3677811550152,
+        "profit_factor": 0.9454933629648024,
+        "market_exposure_pct": 51.811023622047244,
+        "num_position_changes": 245,
+        "tx_cost_bps": 10.0
+      },
+      "long_short_h1": {
+        "total_return_pct": -60.08614108645753,
+        "cagr_pct": -30.54463620816785,
+        "ann_volatility_pct": 28.058414964606616,
+        "sharpe_ratio": -1.1584773877401024,
+        "sortino_ratio": -1.1679393656975474,
+        "max_drawdown_pct": -64.17145529243791,
+        "calmar_ratio": -0.4759847827818749,
+        "win_rate_pct": 45.196850393700785,
+        "profit_factor": 0.806048307126276,
+        "market_exposure_pct": 100.0,
+        "num_position_changes": 241,
+        "tx_cost_bps": 10.0
+      },
+      "long_cash_h5_signal": {
+        "total_return_pct": 30.94928155511152,
+        "cagr_pct": 11.294171104671523,
+        "ann_volatility_pct": 21.38844828595045,
+        "sharpe_ratio": 0.6059278544115715,
+        "sortino_ratio": 0.4648584922668208,
+        "max_drawdown_pct": -26.303137350433868,
+        "calmar_ratio": 0.42938494196340526,
+        "win_rate_pct": 55.952380952380956,
+        "profit_factor": 1.201642838588385,
+        "market_exposure_pct": 39.68503937007874,
+        "num_position_changes": 96,
+        "tx_cost_bps": 10.0
+      }
+    }
+  }
+}

@@ -1,0 +1,17 @@
+# Cloned upstream Kronos repo (clone separately via setup instructions)
+Kronos/
+
+# Large model weights & checkpoints (regenerated via scripts 01 and 03)
+pretrained/
+checkpoints/
+
+# Python / Conda / OS artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.ipynb_checkpoints/
+.venv/
+venv/
+.DS_Store
+*.log
